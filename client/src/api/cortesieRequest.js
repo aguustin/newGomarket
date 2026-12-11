@@ -1,6 +1,6 @@
 import axios from "axios"
 
-export const getAllExcelsRequest = (userId, prodId) => axios.get(`${import.meta.env.VITE_URL}/get_event_cortesies/${userId}/${prodId}`)
+export const getAllExcelsRequest = (userId, prodId) => axios.get(`"${import.meta.env.VITE_URL}"/get_event_cortesies/${userId}/${prodId}`)
 
 export const getAllRRPPExcelsRequest = (userId, prodId) => axios.get(`${import.meta.env.VITE_URL}/get_rrpp_event_excels/${userId}/${prodId}`)
 
